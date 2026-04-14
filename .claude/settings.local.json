@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(\"C:\\\\Users\\\\tmp\\\\Downloads\\\\TexasSolver\\\\TexasSolver-v0.2.0-Windows\\\\console_solver.exe\" --input_file /tmp/test_solve.txt --resource_dir \"C:\\\\Users\\\\tmp\\\\Downloads\\\\TexasSolver\\\\TexasSolver-v0.2.0-Windows\")"
+    ]
+  }
+}
